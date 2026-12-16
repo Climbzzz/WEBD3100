@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pizza Deals | Jamals Pizza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="topbar">
+        <div class="wrap">
+          <span>Restaurant address</span><span>Restaurant phone number</span
+          ><span>Opening hours</span>
+        </div>
+      </div>
+      <div class="nav">
+        <div class="wrap">
+          <a class="logo" href="index.html">Jamals Pizza</a>
+          <button class="menu-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+          <ul id="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="lebanese-menu.html">Lebanese Menu</a></li>
+            <li><a href="pizza-deals.html">Pizza Deals</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="location.html">Location/Hours</a></li>
+            <li><a class="btn btn-call" href="tel:+10000000000">Call To Order</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero gold">
+        <div class="wrap">
+          <div>
+            <p class="mono kicker">Pizza deals</p>
+            <h1>Pizza night starts here</h1>
+            <p>Planning a night in? Look up current deals, then call to order.</p>
+            <a class="btn btn-primary" href="tel:+10000000000">Call To Order</a>
+          </div>
+          <div class="photo" style="background-image: url(images/pizza.jpg)">
+            Photo: images/pizza.jpg
+          </div>
+        </div>
+      </section>
+      <section class="block">
+        <div class="wrap">
+          <p class="mono kicker">Specials</p>
+          <h2>Ways to share</h2>
+          <p class="lead">These are examples. Call to confirm specials, prices, and times.</p>
+          <div class="grid two">
+            <a class="card" href="tel:+10000000000"
+              ><div class="photo" style="background-image: url(images/pizza.jpg)"></div>
+              <div class="body">
+                <h3>Pizza night for two</h3>
+                <p><span class="badge">Limited time</span> A pizza and a side for two.</p>
+              </div></a
+            ><a class="card" href="tel:+10000000000"
+              ><div class="photo" style="background-image: url(images/pizza2.jpg)"></div>
+              <div class="body">
+                <h3>Feed the group</h3>
+                <p><span class="badge lilac">Staff pick</span> Pizzas sized for a crowd.</p>
+              </div></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <nav aria-label="Footer">
+          <a href="about.html">About Us</a><a href="reviews.html">Reviews</a
+          ><a href="location.html">Location/Hours</a><a href="lebanese-menu.html">Lebanese Menu</a>
+        </nav>
+        <a class="btn btn-call" href="tel:+10000000000">Call To Order</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
